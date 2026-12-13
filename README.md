@@ -30,6 +30,14 @@
 
 ---
 
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| 🔹 [Project 1](link) | [working one...updating soon, e.g., Automated multi-tier VPC deployment] | `Terraform` `AWS` |
+| 🔹 [Project 2](link) | [working one...updating soon, e.g., CI/CD pipeline deploying containers to ECS] | `GitHub Actions` `Docker` `ECS` |
+| 🔹 [Project 3](link) | [working one...updating soon, e.g., Centralized monitoring and alerting] | `CloudWatch` `Grafana` |
+
 ## 👨‍💻 About Me
 
 ```yaml
@@ -247,14 +255,6 @@ flowchart LR
 ```
 
 ---
-
-## 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---------|--------------|-------|
-| 🔹 [Project 1](link) | [One-line outcome, e.g., Automated multi-tier VPC deployment] | `Terraform` `AWS` |
-| 🔹 [Project 2](link) | [One-line outcome, e.g., CI/CD pipeline deploying containers to ECS] | `GitHub Actions` `Docker` `ECS` |
-| 🔹 [Project 3](link) | [One-line outcome, e.g., Centralized monitoring and alerting] | `CloudWatch` `Grafana` |
 
 ---
 
