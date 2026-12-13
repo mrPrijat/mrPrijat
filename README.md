@@ -42,7 +42,7 @@ learning:    [Devops-Jenkins]
 reach_me:    [princecsdev0321@gmail.com]
 ```
 
-> 💡 *"Automate the boring, monitor the critical, and document everything."*
+
 
 ---
 
