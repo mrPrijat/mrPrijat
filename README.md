@@ -34,9 +34,10 @@
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
-| 🔹 [Project 1](link) | [working one...updating soon, e.g., Automated multi-tier VPC deployment] | `Terraform` `AWS` |
-| 🔹 [Project 2](link) | [working one...updating soon, e.g., CI/CD pipeline deploying containers to ECS] | `GitHub Actions` `Docker` `ECS` |
-| 🔹 [Project 3](link) | [working one...updating soon, e.g., Centralized monitoring and alerting] | `CloudWatch` `Grafana` |
+| 🔹 [Highly Available Web App](https://github.com/mrPrijat/Highly-Available-Web-App-EC2-ALB-ASG) | Web app across two Availability Zones behind a load balancer; replaces failed servers and scales from 2 to 4 on CPU load, proven with failure and load tests | `EC2` `ALB` `Auto Scaling` `VPC` `CloudWatch` |
+| 🔹 [Django For DevOps CI/CD](https://github.com/mrPrijat/Django-For-DevOps-CICD) | Notes app (Django + React) packaged with Docker, with a Jenkinsfile for CI/CD and an Nginx reverse proxy | `Django` `React` `Docker` `Jenkins` `Nginx` |
+| 🔹 [Jenkins Java CI/CD](https://github.com/mrPrijat/java--jenkins-test) | Jenkins pipeline for a Maven Java app: checkout, build, test, package and run, auto-triggered by GitHub push | `Jenkins` `Maven` `Java` `GitHub Webhook` |
+| 🔹 [Static Website on S3](https://github.com/mrPrijat/staticWeb-gitHub-Action-IAM-aws-s3) | Static website deployed to AWS S3 with a GitHub Actions workflow using IAM credentials | `GitHub Actions` `IAM` `S3` |
 
 ## 👨‍💻 About Me
 
