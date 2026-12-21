@@ -46,7 +46,7 @@ location:    West Bengal, India
 focus:       [Infrastructure as Code, CI/CD, Containers, Observability]
 certified:   [AWS Certified Solutions Architect – Associate (SAA-C03)]
 building:    [current project]
-learning:    [Devops-Jenkins]
+learning:    [Terraform and Docker ]
 reach_me:    [princecsdev0321@gmail.com]
 ```
 
