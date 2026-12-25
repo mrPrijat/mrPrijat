@@ -59,10 +59,6 @@ reach_me:    [princecsdev0321@gmail.com]
   <img src="https://streak-stats.demolab.com?user=mrPrijat&theme=dark&hide_border=true&background=232F3E&ring=FF9900&fire=FF9900&currStreakLabel=FF9900" height="150" alt="Streak stats" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mrPrijat&bg_color=232F3E&color=FF9900&line=FF9900&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
-</p>
-
 ---
 
 <p align="center">
